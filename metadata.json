@@ -1,0 +1,6 @@
+{
+  "name": "Image Splitter",
+  "description": "An elegant, interactive utility to divide large photos into equal-sized grid tiles for social media grids, puzzles, or creative layouts, with instant individual cropping and downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
